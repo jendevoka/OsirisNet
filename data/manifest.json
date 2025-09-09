@@ -1,0 +1,7 @@
+{
+  "people": ["people/kata-voss.json"],
+  "factions": ["factions/ordo-spinarum.json"],
+  "events": ["events/chimera-invasion.json"],
+  "creatures": ["creatures/blood-drinker.json"],
+  "anomalies": ["anomalies/special-thing.json"]
+}

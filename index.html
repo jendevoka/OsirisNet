@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CYBER•DB // Lookup Console</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="crt">
+    <div class="noise"></div>
+    <div class="grid"></div>
+    <div class="wrap">
+      <header class="topbar">
+        <div class="brand">CYBER•DB <span class="blink">▌</span></div>
+        <div class="field" style="flex: 1">
+          <input
+            id="q"
+            class="input"
+            placeholder="Type to query: name, tags, notes, id…"
+            autocomplete="off"
+          />
+          <button class="btn" id="clear">Clear</button>
+        </div>
+        <div class="pill" id="count">0 RESULTS</div>
+      </header>
+
+      <aside class="side">
+        <div class="field"><strong>Filters</strong></div>
+        <div class="filters" id="filters"></div>
+        <div class="hr"></div>
+        <div class="field"><strong>Stats</strong></div>
+        <div id="stats"></div>
+        <div class="hr"></div>
+        <div class="tiny">
+          Hint: Press <strong>/</strong> to focus search. Press
+          <strong>Esc</strong> to close item view.
+        </div>
+      </aside>
+
+      <main class="main">
+        <div class="results" id="results"></div>
+      </main>
+    </div>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "id": "special-thing",
+  "type": "Anomaly",
+  "name": "Place Holder",
+  "tags": ["pathogen", "hivemind", "biotech"],
+  "summary": "placeholder text of textness.",
+  "links": ["chimera-invasion"],
+  "notes": "some notes and stuff"
+}

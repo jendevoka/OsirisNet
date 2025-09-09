@@ -1,0 +1,9 @@
+{
+  "id": "b-drinker",
+  "type": "Creature",
+  "name": "Blood Drinker",
+  "tags": ["infected", "vampire"],
+  "summary": "Standard biter. Mouth too wide, eyes too empty. Likes blood.",
+  "links": ["chimera-invasion"],
+  "notes": "Quills can poison."
+}

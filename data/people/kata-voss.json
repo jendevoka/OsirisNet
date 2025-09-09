@@ -1,0 +1,11 @@
+{
+  "id": "p-kata-01",
+  "type": "Person",
+  "name": "Kata Voss",
+  "aka": ["Iron-Lark"],
+  "factions": ["f-thorns"],
+  "tags": ["netrunner", "ghost", "canoness-aide"],
+  "summary": "Soft-spoken slicer with a spine of razorwire.",
+  "links": ["chimera-invasion"],
+  "notes": "Claims to have burned her SIN in the Bazaar of Shadows."
+}

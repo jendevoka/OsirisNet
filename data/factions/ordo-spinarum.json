@@ -1,0 +1,9 @@
+{
+  "id": "f-thorns",
+  "type": "Faction",
+  "name": "Ordo Spinarum",
+  "tags": ["sisterhood", "austerity", "zeal"],
+  "summary": "Sisters of Thorns; seek meaning through suffering and service.",
+  "links": ["p-kata-01"],
+  "notes": "Battle cry: Thorns never bow."
+}
